@@ -41,4 +41,4 @@
 ---
 
 ### 🎯 Current Focus
-* Actively seeking roles in **Cloud Engineering, GRC, IT Audit, or Security Operations**.
+* Actively seeking roles in **Cloud Engineering/Architect, GRC, IT Audit, or Security Operations**.
