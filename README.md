@@ -22,7 +22,7 @@
   * **Fraud Forensics:** Simulated account-takeover fraud, transaction structuring, and synthetic **banking-style fund transfers**; performed disk forensics using The Sleuth Kit with SHA-256 chain-of-custody logging.  
   * **Threat Hunt & IR:** Conducted containerized multi-stage network intrusions, hypothesis-driven threat hunting in Splunk, and MITRE ATT&CK mapping tailored to **financial sector threat intelligence**.
 
-* **[The Cloud Resume Challenge](https://github.com/saruj111/cloud-resume-challenge)**  
+* **[The Cloud Resume Challenge](https://github.com/saruj111/CloudPortfolio)**  
   *Full-Stack Serverless Infrastructure.*  
   * Architected and deployed a serverless web app using **AWS SAM** (Infrastructure as Code).  
   * Configured Amazon CloudFront with Origin Access Control (OAC), TLS/ACM, Python/Boto3 Lambda functions, and DynamoDB.  
